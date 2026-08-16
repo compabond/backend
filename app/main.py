@@ -12,8 +12,10 @@ app = FastAPI(title="Harykims Intertech API", version="1.0.0")
 # Set up CORS
 origins = [
     settings.FRONTEND_URL,
+    "https://harykimsintertech.vercel.app",
     "https://harykimsintertech.vercel.app/",
     "http://127.0.0.1:5173",
+    "http://localhost:5173",
 ]
 
 app.add_middleware(
